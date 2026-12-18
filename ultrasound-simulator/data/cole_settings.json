@@ -1,0 +1,8 @@
+{
+    "use_field_ii": false,
+    "sigma_r_mm": 0.5,
+    "sigma_l_mm": 1.0,
+    "psf_radial_extent_mm": 3.0,
+    "psf_lateral_extent_mm": 4.0,
+    "pulse_bandwidth": 0.5
+}

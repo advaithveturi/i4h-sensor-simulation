@@ -1,0 +1,12 @@
+{
+    "enable_mcpt": true,
+    "max_collisions": 10,
+    "rays_per_element": 100,
+    "beam_coherence_C0": 0.1,
+    "step_size_px": 0.5,
+    "eps_offset": 0.0,
+    "phi_mu": 0.0,
+    "phi_sigma": 0.7853981634,
+    "phi_a": 0.0,
+    "phi_b": 1.5707963268
+}

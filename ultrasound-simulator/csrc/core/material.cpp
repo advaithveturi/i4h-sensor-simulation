@@ -18,6 +18,7 @@
 #include "ultrasound_simulator/core/material.hpp"
 
 #include <algorithm>
+#include <stdexcept>
 
 #include "ultrasound_simulator/cuda/cuda_helper.hpp"
 
@@ -45,7 +46,10 @@ Materials::Materials() {
                 {"muscle", Material(1.70f, 1.09f, 1580.f, 0.5f, 0.8f, 0.4f)},
                 {"bone", Material(7.80f, 5.f, 4080.f, 0.8f, 0.9f, 0.5f)}};
 
-  // Upload materials to device
+  upload_material_data();
+}
+
+void Materials::upload_material_data() {
   std::vector<Material> material_data;
   material_data.reserve(materials_.size());
   for (size_t index = 0; index < materials_.size(); ++index) {
@@ -54,6 +58,19 @@ Materials::Materials() {
   const size_t material_data_size = materials_.size() * sizeof(Material);
   d_material_data_ = std::make_unique<CudaMemory>(material_data_size);
   d_material_data_->upload(&material_data[0], cudaStreamPerThread);
+}
+
+uint32_t Materials::add_material(const std::string& name, const Material& material) {
+  if (std::any_of(materials_.begin(),
+                  materials_.end(),
+                  [&name](const std::pair<std::string, Material>& item) {
+                    return item.first == name;
+                  })) {
+    throw std::invalid_argument("Material already exists: " + name);
+  }
+  materials_.emplace_back(name, material);
+  upload_material_data();
+  return static_cast<uint32_t>(materials_.size() - 1);
 }
 
 const std::unique_ptr<CudaMemory>& Materials::get_material_data() const {

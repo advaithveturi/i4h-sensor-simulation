@@ -1,0 +1,5 @@
+{
+    "dynamic_range_db": 70.0,
+    "tgc_db_per_cm": 1.5,
+    "reject_threshold_db": 40.0
+}

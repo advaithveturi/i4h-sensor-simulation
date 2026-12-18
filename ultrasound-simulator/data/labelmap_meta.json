@@ -1,0 +1,183 @@
+{
+    "colormap": {
+        "Background": [
+            66,
+            30,
+            95
+        ],
+        "Non-sector area": [
+            0,
+            0,
+            0
+        ],
+        "LV Blood Pool": [
+            231,
+            134,
+            155
+        ],
+        "LV Myocardium": [
+            130,
+            28,
+            40
+        ],
+        "LA Blood Pool": [
+            115,
+            243,
+            246
+        ],
+        "Aorta": [
+            232,
+            125,
+            52
+        ],
+        "Lungs": [
+            242,
+            182,
+            174
+        ],
+        "Vessel": [
+            117,
+            20,
+            245
+        ],
+        "Pericardial Tissue": [
+            251,
+            230,
+            227
+        ],
+        "Left Atrial Appendage": [
+            231,
+            253,
+            254
+        ],
+        "Unknown": [
+            255,
+            255,
+            84
+        ]
+    },
+    "acoustics": {
+        "Background": {
+            "tissue_class": "soft_tissue",
+            "impedance": 1.63,
+            "attenuation": 0.54,
+            "speed_of_sound": 1571,
+            "m0": 0.2,
+            "s0": 0.1,
+            "m1": 0.1,
+            "g": 0.5,
+            "t": 2.0
+        },
+        "Non-sector area": {
+            "tissue_class": "soft_tissue",
+            "impedance": 1.63,
+            "attenuation": 0.54,
+            "speed_of_sound": 1571,
+            "m0": 0.2,
+            "s0": 0.1,
+            "m1": 0.1,
+            "g": 0.5,
+            "t": 2.0
+        },
+        "LV Blood Pool": {
+            "tissue_class": "blood",
+            "impedance": 1.62,
+            "attenuation": 0.18,
+            "speed_of_sound": 1570,
+            "m0": 0.02,
+            "s0": 0.015,
+            "m1": 0.001,
+            "g": 0.7,
+            "t": 2.0
+        },
+        "LV Myocardium": {
+            "tissue_class": "cardiac_muscle",
+            "impedance": 1.71,
+            "attenuation": 0.75,
+            "speed_of_sound": 1576,
+            "m0": 0.53,
+            "s0": 0.05,
+            "m1": 0.51,
+            "g": 0.1,
+            "t": 2.0
+        },
+        "LA Blood Pool": {
+            "tissue_class": "blood",
+            "impedance": 1.62,
+            "attenuation": 0.18,
+            "speed_of_sound": 1570,
+            "m0": 0.02,
+            "s0": 0.015,
+            "m1": 0.001,
+            "g": 0.7,
+            "t": 2.0
+        },
+        "Aorta": {
+            "tissue_class": "blood",
+            "impedance": 1.62,
+            "attenuation": 0.18,
+            "speed_of_sound": 1570,
+            "m0": 0.02,
+            "s0": 0.015,
+            "m1": 0.001,
+            "g": 0.7,
+            "t": 2.0
+        },
+        "Lungs": {
+            "tissue_class": "lung",
+            "impedance": 0.26,
+            "attenuation": 41.0,
+            "speed_of_sound": 1570,
+            "m0": 0.1,
+            "s0": 0.1,
+            "m1": 0.2,
+            "g": 0.9,
+            "t": 1.0
+        },
+        "Vessel": {
+            "tissue_class": "blood",
+            "impedance": 1.62,
+            "attenuation": 0.18,
+            "speed_of_sound": 1570,
+            "m0": 0.02,
+            "s0": 0.015,
+            "m1": 0.001,
+            "g": 0.7,
+            "t": 2.0
+        },
+        "Pericardial Tissue": {
+            "tissue_class": "cardiac_muscle",
+            "impedance": 1.71,
+            "attenuation": 0.75,
+            "speed_of_sound": 1576,
+            "m0": 0.53,
+            "s0": 0.05,
+            "m1": 0.51,
+            "g": 0.1,
+            "t": 2.0
+        },
+        "Left Atrial Appendage": {
+            "tissue_class": "blood",
+            "impedance": 1.62,
+            "attenuation": 0.18,
+            "speed_of_sound": 1570,
+            "m0": 0.02,
+            "s0": 0.015,
+            "m1": 0.001,
+            "g": 0.7,
+            "t": 2.0
+        },
+        "Unknown": {
+            "tissue_class": "liver",
+            "impedance": 1.69,
+            "attenuation": 0.50,
+            "speed_of_sound": 1595,
+            "m0": 0.19,
+            "s0": 0.24,
+            "m1": 1.0,
+            "g": 0.5,
+            "t": 1.0
+        }
+    },
+    "pixel_spacing_mm": 0.1785714286
+}

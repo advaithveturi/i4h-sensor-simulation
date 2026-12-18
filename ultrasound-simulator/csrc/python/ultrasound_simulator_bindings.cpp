@@ -324,6 +324,23 @@ POSITIVE turns from local +z towards +x; NEGATIVE takes the same angles in rever
 
         Returns:
             int: Material index for use in World objects
+      )pbdoc")
+      .def("add_material",
+           &ultrasound_simulator::Materials::add_material,
+           py::arg("name"),
+           py::arg("material"),
+           R"pbdoc(
+        Register a new material under a name that is not yet in use.
+
+        Add materials before creating the simulator. The name can also be used as the
+        World background material.
+
+        Args:
+            name (str): Unique material name
+            material (Material): Acoustic properties of the material
+
+        Returns:
+            int: Material index for use in Mesh objects
       )pbdoc");
 
   // Bind World class

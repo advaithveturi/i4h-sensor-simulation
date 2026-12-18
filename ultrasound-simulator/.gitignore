@@ -22,3 +22,5 @@ third_party/optix/NVIDIA-OptiX-SDK-*
 
 mesh/
 .vscode/launch.json
+
+.DS_Store

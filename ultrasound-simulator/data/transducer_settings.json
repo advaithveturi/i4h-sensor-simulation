@@ -1,0 +1,12 @@
+{
+    "kind": "phased",
+    "radius_mm": 0,
+    "apex_mm": [0.5, 56.25],
+    "num_elements": 128,
+    "array_width_mm": 64.0,
+    "fan_angle_deg": 90,
+    "center_frequency": 3.6e6,
+    "sampling_frequency": 50e6,
+    "max_depth_mm": 79.5,
+    "focus_depth_mm": 60.0
+}

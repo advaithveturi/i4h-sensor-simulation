@@ -64,7 +64,18 @@ class Materials {
 
   uint32_t get_index(const std::string& name) const;
 
+  /**
+   * Register a material under a name that is not yet in use and re-upload the device table.
+   * Add materials before creating the simulator.
+   *
+   * @return index of the new material
+   * @throws std::invalid_argument if the name is already registered
+   */
+  uint32_t add_material(const std::string& name, const Material& material);
+
  private:
+  void upload_material_data();
+
   std::vector<std::pair<std::string, Material>> materials_;
   std::unique_ptr<CudaMemory> d_material_data_;
 };
